@@ -3,7 +3,7 @@
 クライアントに確認していただくための、**パスワード付き公開ページ**です。
 
 - 公開URL：<https://rockdanceai2025-sys.github.io/tsumugi-lp/>
-- パスワード：`tsumugi2026`
+- パスワード：別途お伝えしたものを使ってください（このリポジトリは公開のため、ここには書きません）
 - LPの元データ（制作用）：`rockdanceai2025-sys/city-contact-enkin` の
   ブランチ `claude/estate-buyback-lp-7sxrnj` ／ フォルダ `ihin-lp/`
 
@@ -38,7 +38,7 @@ LPの修正は元データ側（`city-contact-enkin` の `ihin-lp/`）で行い�
 ```bash
 # 元データ側で
 python3 tools/build-preview.py                    # preview.html を作り直す
-node tools/build-encrypted.js tsumugi2026         # site.bin を作り直す
+node tools/build-encrypted.js <パスワード>          # site.bin を作り直す
 # できた site.bin をこのリポジトリに置いて push
 ```
 
